@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Hoàng Huy
+- Mã học viên: 2A202603410
+- Lớp: AI20K K5 · L3A · Track 1
+- Sản phẩm AI: AI kiểm repo bài lab, sản phẩm Nhóm Chưa Có Tên làm từ [ngày 17](https://github.com/hhuydaugg/K5-Track1-Day17-NhomChuaCoTen) và [ngày 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen)): trước khi dán link lên LMS, học viên AI20K đưa link repo GitHub, AI đối chiếu tên repo và các file với yêu cầu nộp bài của lab, chỉ ra file thiếu hoặc sai tên kèm độ tin cậy; học viên tự sửa và tự nộp.
 
 | Nhiệm vụ | File |
 |---|---|
